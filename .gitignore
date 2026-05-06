@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.mex*
+*.fig
+
+# OS
+.DS_Store
+.directory
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*~
